@@ -1,0 +1,126 @@
+[user]: Опиши статус Frozen у грі InsideTheScreen
+[adk_agent]: 
+[tool_call: lookup_status({"name": "frozen"})]
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_9640480943921762086",
+          "args": {
+            "name": "frozen"
+          },
+          "name": "lookup_status"
+        },
+        "thoughtSignature": "EpoECpcEAVjVB3vYm0G4yBWb19sQzsDbE5DAQcgcmIqEgOIt6FYUtXhos0-O95FJKvwj0TyetBdYLkqxtWqZb9I86mZzJlqlT7KlIh59Co2NfjUQVbMaky0EI5-YMAnSPICJrbvDnORz9ZcrL1iqB_59x8DGP_zGTkAVy4TDmBi8Kpx9OIGcQp4ZLNSRh2uFvS8rJKxnIlnAVyeV9FtaY2ztbK-lwuwo5_Y3FY7aTEBMnLbyHfxAk_BuiRemL2NskBm0XwGmDkypici8q5OmVwu89j8r5Oz1pIwKXDlAk6eaj2LrH9WhoBWr8n_YxEKxVL6tXPl2Y2HDK9yCuif9i4fdtQWGoOc1Axf2gUawqxkjpivlqyMFqNfuNcP0ut-Ycw7d3tU0neioef2_oNcIiw9U08B1F0NN5xpBsjIhFz8Iffk0LobvyOaGfHOC6u0UuX8xbmgHXppvg8A5o9T3aCnV1vLILN2bTschtVB-4oLRRMXPTrTAUaE7jkCvKKPhSPAiJi5z21va-Rfo5W7NSiVwclNjI3wmiYVeC7TrrWB7S7O1lwobABMpqE4Isur5uflLp-4CAV2FeN30I-kXQoSxBvcWZynGIzKwNTkYnhHTFwIR3FPxX1tsYSqnPB1w474jkwaYT6_TdSnCxQo8zLdraQu7U3BxhykaDpMgQaAMB-nSVQhQEXZT9waV41KGHEVaxddsAuaf2g5cwA=="
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 16,
+    "promptTokenCount": 804,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 804
+      }
+    ],
+    "thoughtsTokenCount": 94,
+    "totalTokenCount": 914
+  },
+  "invocationId": "e-bb23a2f9-1ed1-4562-8ccb-5880d103b09a",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "e610ed0b-f20e-4336-9242-96883d5f4f3d",
+  "timestamp": 1795896247.947377
+}
+
+[tool_response: lookup_status -> {"result": "NOT_FOUND: no verified information about 'frozen'."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_9640480943921762086",
+          "name": "lookup_status",
+          "response": {
+            "result": "NOT_FOUND: no verified information about 'frozen'."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-bb23a2f9-1ed1-4562-8ccb-5880d103b09a",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "f0c48c7e-821b-4df8-854b-b9b5e2bb1bb9",
+  "timestamp": 1795896247.9483454
+}
+Перевірених даних про статус **Frozen** немає. Можливо, такого статусу не існує в грі InsideTheScreen або його назва відрізняється.
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u0438\u0445 \u0434\u0430\u043d\u0438\u0445 \u043f\u0440\u043e \u0441\u0442\u0430\u0442\u0443\u0441 **Frozen** \u043d\u0435\u043c\u0430\u0454. \u041c\u043e\u0436\u043b\u0438\u0432\u043e, \u0442\u0430\u043a\u043e\u0433\u043e \u0441\u0442\u0430\u0442\u0443\u0441\u0443 \u043d\u0435 \u0456\u0441\u043d\u0443\u0454 \u0432 \u0433\u0440\u0456 InsideTheScreen \u0430\u0431\u043e \u0439\u043e\u0433\u043e \u043d\u0430\u0437\u0432\u0430 \u0432\u0456\u0434\u0440\u0456\u0437\u043d\u044f\u0454\u0442\u044c\u0441\u044f.",
+        "thoughtSignature": "Ev8GCvwGAVjVB3uZsszzirVjL8I5PAq97fF-glorVvYrfQfZA3ZJCqu2m7309qCwkyNpIZMNBG7b4cDmNXhU9c9mBu_wvAxyYJYmSdAbJsed7kcvRgP3CUBlxyUC-xaE9dlqXkXBKIAT6T3Bq6HJ4dbhAKCq6vz1Ju3J5cKL51atIzh7TzRY7CMYepZFGYqxGQOOGfzYiOmvJvz5X9x8IplZ2e-LIQq7WYLR6BlCCDwh4qlTcqxWMJeBV5Z5eoZbexyzmrhwSjwW5191enjXiQ_qtwsqc5ZYl6DyQFer332c35K6mZ8fJ3pkbOJE3Ao9V3w19uqUPKTGIqxe0mDLVyxwNH4go8_fMDVCoQvh2k0IeEC09iTW-CnKkZQembrPe17_Y4WGxDBC33w5cKQbbVwszA8YDxrgMDr1662EbrRGLT__M_t4xR08l8xUwteddxtKL3D8OGgERTlQsUZkYKhCQ0DYZGGagYv-4cwpUsGs2Somn9qUq5x_8x_bFNAImp9jLyyHGGU4QskuhHeJH06cOuZM9XwfpPt1mlkmbnIqU8LV4e5aSZQ_LfC9piMadkyRCfDii4nAGHLe9hXXvyu9mtu_5UT7YUbXhfWyvJ5CP_p9qva-gCNCWT9JhvpUL_vZX87YdpsXRywyeNZeEWWcxV5J3F3wZLePLpmYN6ze9ZGpFHkMAV8N0lGNPT2fLNya6CZMuWweXwe-J4nxGkqFwcI2e9RpLftYqbibVggza0CHVJymHu074JMkcxeac1_M5JDkQTQzNviAkXVgue54_rSUI_pMNwBgfH2D9hw71TeRGqSbGOD_GBJSvE7dGUP2DBQHvQDAIIXKC9yUeRoaqDfZFtC8WcZGSPR_7qv0R-pTkh09oEgmQiY0yPJXdzVjQXRr7gJd4BlJBzWh1BMfAc4BMKCFQC230Wlfj2BlVOdZ6dowDl3LWlX2wRhJiKQNg121E8_Ilsnkbfd3e4SDN1EnBZ7bl4q6MXse_I2ipQbJ9k8fEGnIfqL4ADI217AYPDTGZptIehLJznnIf2VtxvKStExixYCKeKdkhDiwZJMghsExpEUWAOZF-NiWweM_FnJ3Zg9xkCS4tgJfSQw6wG9re0lrHDUJ2bMkfw0xMgLUPDawtwIkdAI51SaeAyi83xXGpdoV7-tKmKCCAg0gUl7QNcIvAYgQt_8AsUZOzg=="
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 36,
+    "promptTokenCount": 938,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 938
+      }
+    ],
+    "thoughtsTokenCount": 140,
+    "totalTokenCount": 1114
+  },
+  "invocationId": "e-bb23a2f9-1ed1-4562-8ccb-5880d103b09a",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "9a7c4605-a927-4b31-9cee-7d1298e2514f",
+  "timestamp": 1795896250.7062888
+}
+
+
+Session: 8a39a13d-9d27-481b-92f1-81baea3ebfa4
+  Resume with: agents-cli run "<message>" --session-id 8a39a13d-9d27-481b-92f1-81baea3ebfa4
+
+real	0m5.793s
+user	0m0.454s
+sys	0m0.057s

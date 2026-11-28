@@ -1,0 +1,158 @@
+[user]: Порівняй статуси Sharpened і Weakened у грі InsideTheScreen
+[adk_agent]: 
+[tool_call: lookup_status({"name": "sharpened"})]
+[tool_call: lookup_status({"name": "weakened"})]
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_6608766998213602778",
+          "args": {
+            "name": "sharpened"
+          },
+          "name": "lookup_status"
+        },
+        "thoughtSignature": "ErsHCrgHAVjVB3sMGQ9Yxiv05Sb-yJxmdzlFNevLaptUKTPvj2ZX1yzHzgqlqNljfYc7b1BsrWpF6ytZRrxPofpk6DhdBxpj-UKkSJYw1POvzqwQ8tfolM9kNnoNamSwAbhePYQSUJggoCiZiC5DPZ22Dp0gJsw2R0V69Mhu3Gveh_xeXth5ZGKQoKEvMWs-NuFATN6XaEs05sNglPRSwqhp2bt0u1ts3u-Mxf08MKkc7kay7asx0TufbyHCfhiLIDSsjruzJk2lFmB27mzB4EeRn3Y_UBOiLXjr9gMypwIxLnN7TDJ8OZHQ5Kcp3HyCdlCIUGvFWMUU8uMS5EIYZxjJyAv9YbXuxkEMi5YzFUw_qeQDORwyO696KwU3NwoWo9t_InB9SjgNJ2TdmKcgWW2YuFMvFNizhc4j6FxMQK2wjnWhgs1LMMnSvxIkIma1koyldS0tFizaosi5pPVrVmK0U-de09JwGrYhZjOIKvPC76bOUglmRdCevjEnkjKF6nIx5ycf-c4Vj4ZmK_mBI4SP7C6zuuwGPSjA8pUDgvHbf4Y009GkZ91kLX77yyx9D989APTOKpkO6qUzE7Rf6Lp18W8BlwicjoUHziuQHl5UQliNYVdrzKgo4JeVE8hEn1tfN21U27z1zKLJl7zaP-6TqjuTX-9VIyiuvIlBMatl6IprS50qh564mCr_argXAB6wpKZzNtrJcmvrywJDpWjhBJtMX3z4jQN45X8NP1f8KJxsZfcgbattv_Jz4SJk417L0veZXI2UTBsfV0hfabTSA7JxOw8xNsjJpbrJuPh53dHa_972n8XawlKdz0wmZ8bEouAMdHgQoyKIk-fq3MiAGLCIYbBb4PLeRunDFQmton4Ub0iwBZJw-uBOoSa2xlTzhGmyurkqK2hhD0ya8KGpdaC-hzxDoBAmEhTy0UsJ-9quF8VpQbFe7ohs_-nMpmsSrM-GxbwFLY4nLL11kU1qH9Yxysi7JxfFf3XpgY841Ptb9noFHDogRmhXfYSv_4T6mYQaSgufwz3JD9quCTTEdvjDsLhLeTdy6YUsnQtjVmnOnH27G1oCwtmsZQJWUSgMKL8CLcNIl3l5_uhy99yJqVcJ11F61B3e5Qyis5k6LSXqJgPjcg7d_T1N2BzdlPTFG34gvW8oyAzmOdVD8eBv0wdnX2ctzzeEDmVwIEUIn93I4-zYVROMhyguvI_BEUrjtOzR_k-YGAa94JqqGWcnaQSLrv-j_ewEMkqjUmNNrrcs4ncaAiRlcufQuw=="
+      },
+      {
+        "functionCall": {
+          "id": "call_6608766998213600073",
+          "args": {
+            "name": "weakened"
+          },
+          "name": "lookup_status"
+        }
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 35,
+    "promptTokenCount": 811,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 811
+      }
+    ],
+    "thoughtsTokenCount": 158,
+    "totalTokenCount": 1004
+  },
+  "invocationId": "e-35d1394f-ee19-4927-bc36-366ccd9476a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "7d54ff7f-4401-4ccb-a63d-efd41a030a93",
+  "timestamp": 1795896229.7642038
+}
+
+[tool_response: lookup_status -> {"result": "sharpened: Sharpened (\u0437\u0430\u0433\u043e\u0441\u0442\u0440\u0435\u043d\u043d\u044f): \u043a\u043e\u0436\u0435\u043d \u043f\u0440\u044f\u043c\u0438\u0439 \u0443\u0434\u0430\u0440 \u043d\u043e\u0441\u0456\u044f \u0437\u0430\u0432\u0434\u0430\u0454 \u043d\u0430 Value \u00d7 Stacks \u0431\u0456\u043b\u044c\u0448\u0435 \u0448\u043a\u043e\u0434\u0438. \u041f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443 \u0441\u0442\u0430\u0442\u0443\u0441 \u043d\u0435 \u043f\u0456\u0434\u0441\u0438\u043b\u044e\u0454; \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c."}]
+[tool_response: lookup_status -> {"result": "weakened: Weakened (\u043e\u0441\u043b\u0430\u0431\u043b\u0435\u043d\u043d\u044f): \u043f\u0440\u044f\u043c\u0456 \u0443\u0434\u0430\u0440\u0438 \u043d\u043e\u0441\u0456\u044f \u0437\u0430\u0432\u0434\u0430\u044e\u0442\u044c \u043d\u0430 Value \u0432\u0456\u0434\u0441\u043e\u0442\u043a\u0456\u0432 \u043c\u0435\u043d\u0448\u0435 \u0448\u043a\u043e\u0434\u0438. \u041f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443 (Poison, Burning, Bleeding), \u044f\u043a\u0443 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u0454 \u043d\u043e\u0441\u0456\u0439, \u0441\u0442\u0430\u0442\u0443\u0441 \u043d\u0435 \u0437\u043c\u0435\u043d\u0448\u0443\u0454; \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_6608766998213602778",
+          "name": "lookup_status",
+          "response": {
+            "result": "sharpened: Sharpened (\u0437\u0430\u0433\u043e\u0441\u0442\u0440\u0435\u043d\u043d\u044f): \u043a\u043e\u0436\u0435\u043d \u043f\u0440\u044f\u043c\u0438\u0439 \u0443\u0434\u0430\u0440 \u043d\u043e\u0441\u0456\u044f \u0437\u0430\u0432\u0434\u0430\u0454 \u043d\u0430 Value \u00d7 Stacks \u0431\u0456\u043b\u044c\u0448\u0435 \u0448\u043a\u043e\u0434\u0438. \u041f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443 \u0441\u0442\u0430\u0442\u0443\u0441 \u043d\u0435 \u043f\u0456\u0434\u0441\u0438\u043b\u044e\u0454; \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c."
+          }
+        }
+      },
+      {
+        "functionResponse": {
+          "id": "call_6608766998213600073",
+          "name": "lookup_status",
+          "response": {
+            "result": "weakened: Weakened (\u043e\u0441\u043b\u0430\u0431\u043b\u0435\u043d\u043d\u044f): \u043f\u0440\u044f\u043c\u0456 \u0443\u0434\u0430\u0440\u0438 \u043d\u043e\u0441\u0456\u044f \u0437\u0430\u0432\u0434\u0430\u044e\u0442\u044c \u043d\u0430 Value \u0432\u0456\u0434\u0441\u043e\u0442\u043a\u0456\u0432 \u043c\u0435\u043d\u0448\u0435 \u0448\u043a\u043e\u0434\u0438. \u041f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443 (Poison, Burning, Bleeding), \u044f\u043a\u0443 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u0454 \u043d\u043e\u0441\u0456\u0439, \u0441\u0442\u0430\u0442\u0443\u0441 \u043d\u0435 \u0437\u043c\u0435\u043d\u0448\u0443\u0454; \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-35d1394f-ee19-4927-bc36-366ccd9476a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "7f58f5ed-ca40-4981-83cb-3387945b180b",
+  "timestamp": 1795896229.7658808
+}
+Ось порівняння статусів **Sharpened** та **Weakened** у грі InsideTheScreen за основними ознаками:
+
+### 1. Що робить статус
+* **Sharpened**: збільшує шкоду носія — кожен прямий удар завдає на **Value × Stacks** більше шкоди.
+* **Weakened**: зменшує шкоду носія — прямі удари завдають на **Value** відсотків менше шкоди.
+
+### 2. Коли статус спрацьовує та на яку шкоду впливає
+* **Sharpened**: спрацьовує при кожному прямому ударі носія. Не підсилює періодичну шкоду.
+* **Weakened**: спрацьовує при прямих ударах носія. Не зменшує періодичну шкоду (Poison, Burning, Bleeding), яку накладає носій.
+
+### 3. Повторне накладання
+* **Sharpened**: повторне накладання додає тривалість (при цьому бонус шкоди масштабується від кількості стеків за формулою `Value × Stacks`).
+* **Weakened**: повторне накладання додає тривалість.
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041e\u0441\u044c \u043f\u043e\u0440\u0456\u0432\u043d\u044f\u043d\u043d\u044f \u0441\u0442\u0430\u0442\u0443\u0441\u0456\u0432 **Sharpened** \u0442\u0430 **Weakened** \u0443 \u0433\u0440\u0456 InsideTheScreen \u0437\u0430 \u043e\u0441\u043d\u043e\u0432\u043d\u0438\u043c\u0438 \u043e\u0437\u043d\u0430\u043a\u0430\u043c\u0438:\n\n### 1. \u0429\u043e \u0440\u043e\u0431\u0438\u0442\u044c \u0441\u0442\u0430\u0442\u0443\u0441\n* **Sharpened**: \u0437\u0431\u0456\u043b\u044c\u0448\u0443\u0454 \u0448\u043a\u043e\u0434\u0443 \u043d\u043e\u0441\u0456\u044f \u2014 \u043a\u043e\u0436\u0435\u043d \u043f\u0440\u044f\u043c\u0438\u0439 \u0443\u0434\u0430\u0440 \u0437\u0430\u0432\u0434\u0430\u0454 \u043d\u0430 **Value \u00d7 Stacks** \u0431\u0456\u043b\u044c\u0448\u0435 \u0448\u043a\u043e\u0434\u0438.\n* **Weakened**: \u0437\u043c\u0435\u043d\u0448\u0443\u0454 \u0448\u043a\u043e\u0434\u0443 \u043d\u043e\u0441\u0456\u044f \u2014 \u043f\u0440\u044f\u043c\u0456 \u0443\u0434\u0430\u0440\u0438 \u0437\u0430\u0432\u0434\u0430\u044e\u0442\u044c \u043d\u0430 **Value** \u0432\u0456\u0434\u0441\u043e\u0442\u043a\u0456\u0432 \u043c\u0435\u043d\u0448\u0435 \u0448\u043a\u043e\u0434\u0438.\n\n### 2. \u041a\u043e\u043b\u0438 \u0441\u0442\u0430\u0442\u0443\u0441 \u0441\u043f\u0440\u0430\u0446\u044c\u043e\u0432\u0443\u0454 \u0442\u0430 \u043d\u0430 \u044f\u043a\u0443 \u0448\u043a\u043e\u0434\u0443 \u0432\u043f\u043b\u0438\u0432\u0430\u0454\n* **Sharpened**: \u0441\u043f\u0440\u0430\u0446\u044c\u043e\u0432\u0443\u0454 \u043f\u0440\u0438 \u043a\u043e\u0436\u043d\u043e\u043c\u0443 \u043f\u0440\u044f\u043c\u043e\u043c\u0443 \u0443\u0434\u0430\u0440\u0456 \u043d\u043e\u0441\u0456\u044f. \u041d\u0435 \u043f\u0456\u0434\u0441\u0438\u043b\u044e\u0454 \u043f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443.\n* **Weakened**: \u0441\u043f\u0440\u0430\u0446\u044c\u043e\u0432\u0443\u0454 \u043f\u0440\u0438 \u043f\u0440\u044f\u043c\u0438\u0445 \u0443\u0434\u0430\u0440\u0430\u0445 \u043d\u043e\u0441\u0456\u044f. \u041d\u0435 \u0437\u043c\u0435\u043d\u0448\u0443\u0454 \u043f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0443 \u0448\u043a\u043e\u0434\u0443 (Poison, Burning, Bleeding), \u044f\u043a\u0443 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u0454 \u043d\u043e\u0441\u0456\u0439.\n\n### 3. \u041f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f\n* **Sharpened**: \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c (\u043f\u0440\u0438 \u0446\u044c\u043e\u043c\u0443 \u0431\u043e\u043d\u0443\u0441 \u0448\u043a\u043e\u0434\u0438 \u043c\u0430\u0441\u0448\u0442\u0430\u0431\u0443\u0454\u0442\u044c\u0441\u044f \u0432\u0456\u0434 \u043a\u0456\u043b\u044c\u043a\u043e\u0441\u0442\u0456 \u0441\u0442\u0435\u043a\u0456\u0432 \u0437\u0430 \u0444\u043e\u0440\u043c\u0443\u043b\u043e\u044e `Value \u00d7 Stacks`).\n* **Weakened**: \u043f\u043e\u0432\u0442\u043e\u0440\u043d\u0435 \u043d\u0430\u043a\u043b\u0430\u0434\u0430\u043d\u043d\u044f \u0434\u043e\u0434\u0430\u0454 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c.",
+        "thoughtSignature": "EtwJCtkJAVjVB3vqDEdJdJxBuZF7rmuR-2gvsMgEU5AoJ2_YuSf5n9Eauoj1FgNKfOMrOdhW4h91vhKszPOt_oKsBD4jKyTGUDFGlh2uSyzJ01Ocrd6fFJV4t0x4Zhc94SdmKDgB6_jFQoGFSHfRw63kJxfoZ5b8JP03ORnehxJZtNWz_HmmPM3EzX8nnDR4rvEOO9P6iv8GwvYlnZ6VMzVfPzPKJuWqd4afjWQ3RfM3acC1jLLe_1IDraqg6x-o3SIghwi7uc3Cd_zAh2WvKVyYnwzn75sU3X44PbAs9efujQhqC_TzJwAoNM3xliTohiY8RfWEVYC2G8p8-Nca7_OojcD93BCdJaWibN1elkWUWU3iqYRDoL6zG1NKHvCXEc0OumRdyTcpi6RnNCkgNPC1ER1jsX-tYgjOKXlKdKkujjzMgeqbn-RrvbSpBXk4u6dP_tqhViob1oI0Os7Ljyl6kciFeXfLOOdf4pE_9102heDobvzCocNJYYnD9nt-ZW79b6MC_t3ye-ZVkSS_XZwYbhbpyxTfSXy3U3tDXf-xNwp8NRddQmIDTCtVmJKxCupDlNbPfXeUXbEh1eJ7aEIpeZdbxI0xeEHJ6puTKFdDZnr3gnvyFzXKrhaOGNcwvMW_3bSAO67N6yS_--53jsM_sH7i_ljhpeOJWo9x83mQq-wSRjPVo_HC5udtTHP_F06EKlDTV1z4-taJWyBGucXZBEDs8gzxckHwrCezMVA4CIHvK_5x7MrZbYUFs9aecWY4X1IGcj6DjsiptAoCHsEBaayaPWQGJbDM5TTRBUhXW-CmqbB3S1kwV5HWRzadTlJzr0ZAo6lnRXgq2kLoLFaOaKdqFojPnmfc8oGBtVS7MZTwFbdCfiSLMSnjnbQ2NpaRaAgjxUw5gVfQUSQcbLTVv6ute3u8dSK24lYr0Zuv8rJdMi0l5BkuPIH22RkJZm_Jp63NGHWYFT1YQtRvPnm71RiIOkTCPz3FLFlAL9YFl-e5UGzJ9hl3-Ssh-_BmW4x-GHHU-WRiQJA7tmbEv-vIGOrr2HDv3sYcgG839w9g8IyU4P9Eyk9HYsP-5xNghgjR5SbVUL86709BiXS14zXIKQyBDi95rnWIv-YvfsNr-Ai3-GF-YUiYj5EfUV9YgN9njs9mzy3kcBZgBjR7yuB6hCWQCkY5mfP98fqsaH_HTHRkqYP-H6fMH8js6NHrUZVvor3eNF7n5r58cFdH_b8KQEbP5eW-IpUvnQBFZ8EBZ6trrRUVrl0lzurlqL6o_D4m3nFN8b9F7BqFKvhuy7AIrSv4E8XvO8cV_UIr4Ohd-dEm53MZ5KLxESVgOLDrWcy9QGn-YT8fO5r_mj9X3I-yqL5mowzWkVFhFy4QULl9SklwPi-1yPmd6OAjUgqqvKdUH7pkGbNuIMWRz2nEmZjePvsjL6FwhJQMXo1B-zYSvsojO_orS-1trFhnZePSZqeGbdorm-TVollO0tGyb1a8SKUIzK4rh8lmXvdIKuqUD6pDjHMOcaBED0t7dXMkkqjXUxWC_NvjJXbNPVME04XrI_-N21Xz-5yiX7D2sWBidsai-ew9l6Clct9lNSRAflRHXszrHvAnSKzJuavov9FkTXqkKAg00AmIrwYDu0QDHFl0SxNf3rck727awvs="
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 274,
+    "promptTokenCount": 1153,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1153
+      }
+    ],
+    "thoughtsTokenCount": 221,
+    "totalTokenCount": 1648
+  },
+  "invocationId": "e-35d1394f-ee19-4927-bc36-366ccd9476a3",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "f099bc34-98b7-4448-815e-08bcd03296e5",
+  "timestamp": 1795896235.7718349
+}
+
+
+Session: 468d82ff-0928-4bd5-b00c-5d2cd62dc4c7
+  Resume with: agents-cli run "<message>" --session-id 468d82ff-0928-4bd5-b00c-5d2cd62dc4c7
+
+real	0m9.867s
+user	0m0.507s
+sys	0m0.040s

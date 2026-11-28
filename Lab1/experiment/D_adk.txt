@@ -1,0 +1,126 @@
+[user]: Опиши статус Frozen у грі InsideTheScreen
+[adk_agent]: 
+[tool_call: lookup_status({"name": "frozen"})]
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_3866590251100514342",
+          "args": {
+            "name": "frozen"
+          },
+          "name": "lookup_status"
+        },
+        "thoughtSignature": "ErQECrEEAVjVB3tNN_z10yORncExlX0wTEQO__b-djDUMXcKnrfK0DhhZCF90OGF9fDRKdtgMlK8CAr8Y-MG7O2COTu5QFGL_sXL-sRKVY_51X084MmeV8KiC5ti7DLHsziBJx3xgu09_bDMa503U9JFuu7EwkacfC8eEzqyd4bvMrtgv_uykCOnldxtq_bGTpjlj-iHpkA1pdJfje68pNQkYm063EpLKProp_u5WBHAwEVsKx8tA20NIEkJk6GYGXs1jh009RmXcE3DjfyqTevhr9rOc2Y1FNc3vTHpVSeqSDF14EAxUTRl5W8GBcGz1vXwDW7o8ZRYX0_zBTrPFM7v_yggiuRu5ZUHNxHeJReaJj8fwybxhSsZtcn447-LMbtJBsPst7vApapk42bvlEsxaQNO9HBKsLsZ2OOu23WN4LdoKO-17MnzWDSqicoEXvOhCpZJ17hllSXiSZGsKuJh0g3g4Xe4bFl70twDrhamsvFSlE3vjrTFad42zQgWFCDjnalrCnIphK8gCs-fcD28XDRMLu1Gv7Q2JMKOIyWfCMRHVt9uFPvo5SVmC9qPBDxyqARcNy-23vSb5zv4eCj5u-g1_7x2W2Yso5VJ3rpwn4y2nVN3-3NGBjNh8MG72YOL8w4SH7jlqEFK9qlxl2zay-yuU-pcddYif6RWAe2qUVRqDomeTpJ6pwUJ17jr1Fta768oMIrcVm_vc1_bh8EvE6luf16eq1jS3MwLbtQ-qIxcesBS"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 16,
+    "promptTokenCount": 804,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 804
+      }
+    ],
+    "thoughtsTokenCount": 80,
+    "totalTokenCount": 900
+  },
+  "invocationId": "e-754516ab-f683-48a7-a6d5-fb31ee7456f9",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "65f7c603-da8f-450d-a6c5-de491ad1a76f",
+  "timestamp": 1795892986.8881252
+}
+
+[tool_response: lookup_status -> {"result": "NOT_FOUND: no verified information about 'frozen'."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_3866590251100514342",
+          "name": "lookup_status",
+          "response": {
+            "result": "NOT_FOUND: no verified information about 'frozen'."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-754516ab-f683-48a7-a6d5-fb31ee7456f9",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "f0f51585-3ac3-4a2a-8717-4bab80f95c4b",
+  "timestamp": 1795892986.8896735
+}
+Перевірених даних про статус **Frozen** у грі InsideTheScreen немає.
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "text": "\u041f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u0438\u0445 \u0434\u0430\u043d\u0438\u0445 \u043f\u0440\u043e \u0441\u0442\u0430\u0442\u0443\u0441 **Frozen** \u0443 \u0433\u0440\u0456 InsideTheScreen \u043d\u0435\u043c\u0430\u0454.",
+        "thoughtSignature": "EsIGCr8GAVjVB3syysncrswFJ3He_izD5BRVDI9wtGAMks6bisOrNsPMrsT-r1R9KMQM3fTzThJ35RkZwK1_WiNOrf5DV_1Tm92MK9V4nOpWJ71tmrOduupHH1xYXflzb7jJDYjtOTXWHPPS1olXadJWD0VSPKRSGXmC7FP4LpfI08Hoj1jW8nni39HW2QM0GL_JE6pRsurL-ExF8RRgfCi2E4gbHBAzx5hL_yMM6Kznjqa0pv5O_9jca6FyQB6fmnB0IVa-njFpKOS0NUhyWqa9fLD7YFvJyVS2886lGmXJQCCZCGw1GqTXuwBu72HuQ5Sgw5KsodCxvhsTC3-fR_HEQAeWtUk8zT-fkd1y6UcK3S4sqzfIX-lcrxqJWN6GoNQDUvShUUGfJ_HgLsxtjotcr5UTxEG3I8uYem270O0sRLjP6WE5TfkPEO3TmC7jNdjpGkpNSiRBRQgndNXQOzmEfKc6kF_7a3OWQM25GK9zABYqzdOuUrgTg4j5Kic556eVnlybegeE5-BCXeaevb8ovTTdPx6UUbWPitJTj0qyOUgT0_UWvtT9eBFtXharI4GVVZI4d6WlGh8XF3BdYPHKleAtYd0WEUzL57EiBGXIpbmiD9mSa0tk-K9BqEQBIdW9YzuQrFNoiSaAUbndmndBXT0TSe-uTyjZsOcBTQe3_iA14e4p3538m7Xcj9U6WJcOztCIubgSEa5_bnks4myyOUxQqGOAAgUblXy5gDg6FjdRWplk0ow4G47QhhsfjO8FYlueLdHOC5xYPAQGI4nLRkgRQXYcvQYCTWm1X2-C2bzvDyMRRHike8ko-k0hriHYCMGs9wp0mA7sohrWGtpnPaNz20OzX2ZU3-dq-zSOWZzN82tYiTzuvsK_DqmjZNaMDvn7nNGs8o45Pk6XI5vmI4oZp7lPnn_7g8_YeYYqxtlpyNtYlARN_T8Yn8KMK8qb4k9UkB3_P5GQGe4vjSK9V_IpE8_r3F66XqOHE7Un6FHAJyCWTvT2ZZsMsnmO3n98YCkCH4lRa1KlJ-9VGUYVusgbURNmnF2hbySeDT5AcQUuIoMRKvKC_f7wtabTbETc6yV1xwUK6kIK1n8LGE5dPi9D"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 18,
+    "promptTokenCount": 924,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 924
+      }
+    ],
+    "thoughtsTokenCount": 127,
+    "totalTokenCount": 1069
+  },
+  "invocationId": "e-754516ab-f683-48a7-a6d5-fb31ee7456f9",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "7e841d70-d4fe-4fc6-a620-67bb7fd60bfb",
+  "timestamp": 1795892989.542807
+}
+
+
+Session: 2d422c8e-8b60-424d-9b95-6559d17bb739
+  Resume with: agents-cli run "<message>" --session-id 2d422c8e-8b60-424d-9b95-6559d17bb739
+
+real	0m5.585s
+user	0m0.409s
+sys	0m0.056s

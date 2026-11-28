@@ -1,0 +1,130 @@
+[user]: Що робить статус Undying у грі InsideTheScreen?
+[adk_agent]: 
+[tool_call: lookup_status({"name": "undying"})]
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "functionCall": {
+          "id": "call_8257469061067363709",
+          "args": {
+            "name": "undying"
+          },
+          "name": "lookup_status"
+        },
+        "thoughtSignature": "EukCCuYCAVjVB3soppp4XCYP20L3eh3Gx3-1hzke8w__sk3yTIKypnlFQx29UBmnv-dsYqS2A3hQqFyJktUSp2PdDhRQ1a-u8Xc0Alk2CDBFmemGxBTDe-LU0SFttVTq-CPRp69ucmmhn26fZHzcqOUFKtuu81YOXFVRvksbnPSH7njEPnXth-DMiYkH6V-2VQ-1SIwKWpSVb5bvy-mGgUCbn8x7a9NoeqXExpkL-Dx1OY0A-r6B1yuiRN6mktW7wC9WfrNY4vxK4dsAdP0iLldEX_6krPJcjLk6zmyFQjoBaDim-i3aNTZXbVxLxvECPGSA8lTnPP8fLOsMUrlD7CY3K5GVVDALiA7fAtduP9MO7xcuGDne1iLtqm1xbGnXe-o0wgP1sT3jp8L2SV3Z5SUlUe3NSvay0F1sathtR8wVXFZ55S487uBxyzs_ku-UOPhTmliwx1Ftjo0tK9ZytNAoZs_CQXVh87B-Tw=="
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 17,
+    "promptTokenCount": 807,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 807
+      }
+    ],
+    "thoughtsTokenCount": 47,
+    "totalTokenCount": 871
+  },
+  "invocationId": "e-5274d168-32a4-422c-89f5-9e94c66692da",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "longRunningToolIds": [],
+  "id": "e86f68a8-bb78-44a5-96e4-1af3ee038fe1",
+  "timestamp": 1795892962.8288944
+}
+
+[tool_response: lookup_status -> {"result": "undying: Undying (\u043d\u0435\u0432\u043c\u0438\u0440\u0443\u0449\u0456\u0441\u0442\u044c): \u043f\u043e\u0441\u0442\u0456\u0439\u043d\u0438\u0439 \u0441\u0442\u0430\u0442\u0443\u0441, \u044f\u043a\u0438\u0439 \u0434\u0456\u0454 \u0432\u0435\u0441\u044c \u0431\u0456\u0439; \u0437 \u043d\u0438\u043c \u043f\u043e\u0447\u0438\u043d\u0430\u0454 \u0431\u0456\u0439 \u0432\u043e\u0440\u043e\u0433 Skeleton Warrior. \u041a\u043e\u043b\u0438 \u0437\u0434\u043e\u0440\u043e\u0432'\u044f \u043d\u043e\u0441\u0456\u044f \u043c\u0430\u043b\u043e \u0431 \u0443\u043f\u0430\u0441\u0442\u0438 \u0434\u043e \u043d\u0443\u043b\u044f, \u0432\u0456\u043d \u043f\u043e\u0432\u0435\u0440\u0442\u0430\u0454\u0442\u044c\u0441\u044f \u0437 40 % \u043c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u0437\u0434\u043e\u0440\u043e\u0432'\u044f \u0456 \u0432\u0442\u0440\u0430\u0447\u0430\u0454 \u0432\u0441\u0456 \u0441\u0442\u0430\u0442\u0443\u0441\u0438, \u0440\u0430\u0437\u043e\u043c \u0437 Undying."}]
+{
+  "content": {
+    "parts": [
+      {
+        "functionResponse": {
+          "id": "call_8257469061067363709",
+          "name": "lookup_status",
+          "response": {
+            "result": "undying: Undying (\u043d\u0435\u0432\u043c\u0438\u0440\u0443\u0449\u0456\u0441\u0442\u044c): \u043f\u043e\u0441\u0442\u0456\u0439\u043d\u0438\u0439 \u0441\u0442\u0430\u0442\u0443\u0441, \u044f\u043a\u0438\u0439 \u0434\u0456\u0454 \u0432\u0435\u0441\u044c \u0431\u0456\u0439; \u0437 \u043d\u0438\u043c \u043f\u043e\u0447\u0438\u043d\u0430\u0454 \u0431\u0456\u0439 \u0432\u043e\u0440\u043e\u0433 Skeleton Warrior. \u041a\u043e\u043b\u0438 \u0437\u0434\u043e\u0440\u043e\u0432'\u044f \u043d\u043e\u0441\u0456\u044f \u043c\u0430\u043b\u043e \u0431 \u0443\u043f\u0430\u0441\u0442\u0438 \u0434\u043e \u043d\u0443\u043b\u044f, \u0432\u0456\u043d \u043f\u043e\u0432\u0435\u0440\u0442\u0430\u0454\u0442\u044c\u0441\u044f \u0437 40 % \u043c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u0437\u0434\u043e\u0440\u043e\u0432'\u044f \u0456 \u0432\u0442\u0440\u0430\u0447\u0430\u0454 \u0432\u0441\u0456 \u0441\u0442\u0430\u0442\u0443\u0441\u0438, \u0440\u0430\u0437\u043e\u043c \u0437 Undying."
+          }
+        }
+      }
+    ],
+    "role": "user"
+  },
+  "invocationId": "e-5274d168-32a4-422c-89f5-9e94c66692da",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "f7e3df55-01bf-4e49-b170-13aba2885c1b",
+  "timestamp": 1795892962.8305547
+}
+Статус **Undying** (невмирущість) у грі InsideTheScreen діє так:
+
+* **Тип дії:** постійний статус, який триває весь бій (з ним починає бій ворог Skeleton Warrior).
+* **Ефект:** коли здоров'я носія мало б упасти до нуля, він повертається до життя з 40% максимального здоров'я.
+* **Зняття ефекту:** після спрацьовування носій втрачає всі статуси, включно із самим статусом Undying.
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "text": "\u0421\u0442\u0430\u0442\u0443\u0441 **Undying** (\u043d\u0435\u0432\u043c\u0438\u0440\u0443\u0449\u0456\u0441\u0442\u044c) \u0443 \u0433\u0440\u0456 InsideTheScreen \u0434\u0456\u0454 \u0442\u0430\u043a:\n\n* **\u0422\u0438\u043f \u0434\u0456\u0457:** \u043f\u043e\u0441\u0442\u0456\u0439\u043d\u0438\u0439 \u0441\u0442\u0430\u0442\u0443\u0441, \u044f\u043a\u0438\u0439 \u0442\u0440\u0438\u0432\u0430\u0454 \u0432\u0435\u0441\u044c \u0431\u0456\u0439 (\u0437 \u043d\u0438\u043c \u043f\u043e\u0447\u0438\u043d\u0430\u0454 \u0431\u0456\u0439 \u0432\u043e\u0440\u043e\u0433 Skeleton Warrior).\n* **\u0415\u0444\u0435\u043a\u0442:** \u043a\u043e\u043b\u0438 \u0437\u0434\u043e\u0440\u043e\u0432'\u044f \u043d\u043e\u0441\u0456\u044f \u043c\u0430\u043b\u043e \u0431 \u0443\u043f\u0430\u0441\u0442\u0438 \u0434\u043e \u043d\u0443\u043b\u044f, \u0432\u0456\u043d \u043f\u043e\u0432\u0435\u0440\u0442\u0430\u0454\u0442\u044c\u0441\u044f \u0434\u043e \u0436\u0438\u0442\u0442\u044f \u0437 40% \u043c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u0437\u0434\u043e\u0440\u043e\u0432'\u044f.\n* **\u0417\u043d\u044f\u0442\u0442\u044f \u0435\u0444\u0435\u043a\u0442\u0443:** \u043f\u0456\u0441\u043b\u044f \u0441\u043f\u0440\u0430\u0446\u044c\u043e\u0432\u0443\u0432\u0430\u043d\u043d\u044f \u043d\u043e\u0441\u0456\u0439 \u0432\u0442\u0440\u0430\u0447\u0430\u0454 \u0432\u0441\u0456 \u0441\u0442\u0430\u0442\u0443\u0441\u0438, \u0432\u043a\u043b\u044e\u0447\u043d\u043e \u0456\u0437 \u0441\u0430\u043c\u0438\u043c \u0441\u0442\u0430\u0442\u0443\u0441\u043e\u043c Undying.",
+        "thoughtSignature": "EtYGCtMGAVjVB3umRT8LONwQaLZ9Hn3X3F8ehZaJkZXXvFN0ELUxCDElcxYvkwVUi3KbEphbcd4fCsQi-F3k7x-EqOMnj4JhDjGoFGBW0jpA9SauEGoOi2PTygSz2Uh0ZWMm-M5YxTSVYAWRc2BGzAaCwLEAqbZ5LGZwKFqdNliSftlsMA4EWQXnAuH7ktPjdrnm4C8jLHkXfB1kjlRfsFu3pXHpkToOEJiy4_Nu9qC9Ujh-Mx56rL20zNdT2q8iwI45U06zTEkIrVCMUVt9Q04Nj2zp0zH0XBzY7LCsW9d3F2mnKeVJaxwc3EaTsWznei01JKabD-sZKY43ssXdGqZWuuQCzG2Y43F9LkY6vgablXEmT6VR8E3RcwAW4UpgJKn-lzOgvtl2pGWlAlhtLqElWNJFjUixp3WVx3iaTHfFwtvOW5SFsuWuvNbCXze2eihRmLkFq57rXtvhL1rVgZlYo4C-gGK7_xVpkXk9OUuVAP_U4sysOr86G4DNN503yIAjj8p822UekfvUlfSi_TYeXwCZeUsoxdNduBLI3a0uRHqNtFixsn0ebYscqGZcZsqleZmF9_Gh-WQbsFHc23x18nhvQVyFjB9Et5yw5zkyT2pfaf7CvrD1JAS-tzq3a4ou-mhMyTRZsQSN-q80p4Ulwgqvg5A2MPxCC1jvTw_UALz677ULKm4nRjRFA-E8-3APpR78brgqdQ0B7CEwSJdZbCi1ZsZgNtBtqIzGLMyY0Kishzjpp7gI7s8GAvOZYTvojp5i-5iTzaQ5Is79NiBdzjC0Jarmz8FaKtzr6oGhL2Xn5EwLULO9mtZ4uRXJFep3EePwPzTBbjg_Mh9XDnqn7FeG4kDZlrkdj1TVK-FpXPS4KPs9Ej4iL5exTXcT8GQvsJzCEHkyJai5M-2azqLTqXa9LUf7WUUZ00sS2TLxtOfTa3eguzBXuYsEt2OUsDoam4r5i0hHWGnmDWHWoiZzhbvazLofwWlHkf1XIyv9SVWn8NAvgFImE6egkasMrAKptcMWMjoJwYc0HeslaWbM6jsPdpBlsIIkFRWORjTOSSb2P1_M6ZPolDJkIXZitcCbiQtI4hyE-8DrTo0e9D3Yd7uTR9cRTtfLAFt6DTzFBqCO0BBC55Y="
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 123,
+    "promptTokenCount": 960,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 960
+      }
+    ],
+    "thoughtsTokenCount": 122,
+    "totalTokenCount": 1205
+  },
+  "invocationId": "e-5274d168-32a4-422c-89f5-9e94c66692da",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "3cbad5f8-9c8c-4670-b3d9-3b98e8fda71e",
+  "timestamp": 1795892966.722893
+}
+
+
+Session: 072889a4-3654-4f24-bcf2-a88bd7ecce68
+  Resume with: agents-cli run "<message>" --session-id 072889a4-3654-4f24-bcf2-a88bd7ecce68
+
+real	0m6.532s
+user	0m0.420s
+sys	0m0.048s

@@ -1,0 +1,59 @@
+{
+  "goal": "Які статуси в InsideTheScreen завдають періодичної шкоди і чим вони відрізняються?",
+  "stop_reason": "finish",
+  "steps": 5,
+  "llm_calls": 5,
+  "final_answer": "В InsideTheScreen періодичної шкоди завдають такі статуси:\n\n1. Poison (отрута) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Повторне накладання додає тривалість, а не стеки. На цю шкоду не впливають Sharpened і Weakened.\n2. Burning (горіння) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Повторне накладання додає тривалість, а не стеки. На цю шкоду не впливають Sharpened і Weakened.\n3. Bleeding (кровотеча) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Головна відмінність: при повторному накладанні додаються стеки, а тривалість стає більшою з двох значень (тоді як отрута і горіння збільшують лише тривалість і не залежать від Sharpened/Weakened).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "list_statuses_by_kind",
+      "arguments": {
+        "kind": "periodic-damage"
+      },
+      "decision_summary": "Отримати список статусів періодичної шкоди для подальшого аналізу кожного з них.",
+      "observation": "periodic-damage: poison, burning, bleeding",
+      "seconds": 2.82
+    },
+    {
+      "step": 2,
+      "action": "lookup_status",
+      "arguments": {
+        "name": "poison"
+      },
+      "decision_summary": "Перевіряю статус poison зі списку статусів періодичної шкоди.",
+      "observation": "poison: Poison (отрута): періодична шкода - у кінці кожного ходу носія завдає Value × Stacks шкоди. Повторне накладання додає тривалість, а не стеки; Sharpened і Weakened на цю шкоду не впливають.",
+      "seconds": 3.22
+    },
+    {
+      "step": 3,
+      "action": "lookup_status",
+      "arguments": {
+        "name": "burning"
+      },
+      "decision_summary": "Look up the burning status to compare periodic damage effects.",
+      "observation": "burning: Burning (горіння): періодична шкода - у кінці кожного ходу носія завдає Value × Stacks шкоди. Повторне накладання додає тривалість, а не стеки; Sharpened і Weakened на цю шкоду не впливають.",
+      "seconds": 2.54
+    },
+    {
+      "step": 4,
+      "action": "lookup_status",
+      "arguments": {
+        "name": "bleeding"
+      },
+      "decision_summary": "Перевіряємо останній статус періодичної шкоди bleeding зі знайденого списку.",
+      "observation": "bleeding: Bleeding (кровотеча): періодична шкода - у кінці кожного ходу носія завдає Value × Stacks шкоди. Повторне накладання додає стеки, а тривалість стає більшою з двох значень.",
+      "seconds": 3.16
+    },
+    {
+      "step": 5,
+      "action": "finish",
+      "arguments": {
+        "answer": "В InsideTheScreen періодичної шкоди завдають такі статуси:\n\n1. Poison (отрута) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Повторне накладання додає тривалість, а не стеки. На цю шкоду не впливають Sharpened і Weakened.\n2. Burning (горіння) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Повторне накладання додає тривалість, а не стеки. На цю шкоду не впливають Sharpened і Weakened.\n3. Bleeding (кровотеча) — у кінці кожного ходу носія завдає шкоди у розмірі Value × Stacks. Головна відмінність: при повторному накладанні додаються стеки, а тривалість стає більшою з двох значень (тоді як отрута і горіння збільшують лише тривалість і не залежать від Sharpened/Weakened)."
+      },
+      "decision_summary": "Усі статуси періодичної шкоди перевірено, інформації достатньо для фінальної відповіді.",
+      "observation": null,
+      "seconds": 6.76
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+[user]: Що таке статусний ефект у покрокових карткових іграх?
+[adk_agent]: **Статусний ефект** у покрокових карткових іграх — це тимчасовий або постійний стан, накладений на персонажа (чи карту), який змінює його характеристики, поведінку або щоходу впливає на його показники.
+
+Зазвичай статусні ефекти поділяються на:
+* **Позитивні (бафи):** наприклад, посилення атаки, захисту або регенерація здоров'я.
+* **Негативні (дебафи):** періодична шкода (отрута, горіння), ослаблення атаки чи броні.
+* **Ефекти контролю:** пропуск ходу, оглушення, замороження чи заборона розігрувати певні типи карт.
+
+Більшість статусів мають **тривалість** (кількість ходів/раундів, протягом яких діє ефект) та/або **стеки** (рівні накопичення, які посилюють силу чи тривалість ефекту).
+{
+  "modelVersion": "gemini-3.8-flash",
+  "content": {
+    "parts": [
+      {
+        "text": "**\u0421\u0442\u0430\u0442\u0443\u0441\u043d\u0438\u0439 \u0435\u0444\u0435\u043a\u0442** \u0443 \u043f\u043e\u043a\u0440\u043e\u043a\u043e\u0432\u0438\u0445 \u043a\u0430\u0440\u0442\u043a\u043e\u0432\u0438\u0445 \u0456\u0433\u0440\u0430\u0445 \u2014 \u0446\u0435 \u0442\u0438\u043c\u0447\u0430\u0441\u043e\u0432\u0438\u0439 \u0430\u0431\u043e \u043f\u043e\u0441\u0442\u0456\u0439\u043d\u0438\u0439 \u0441\u0442\u0430\u043d, \u043d\u0430\u043a\u043b\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0430 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430 (\u0447\u0438 \u043a\u0430\u0440\u0442\u0443), \u044f\u043a\u0438\u0439 \u0437\u043c\u0456\u043d\u044e\u0454 \u0439\u043e\u0433\u043e \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0438, \u043f\u043e\u0432\u0435\u0434\u0456\u043d\u043a\u0443 \u0430\u0431\u043e \u0449\u043e\u0445\u043e\u0434\u0443 \u0432\u043f\u043b\u0438\u0432\u0430\u0454 \u043d\u0430 \u0439\u043e\u0433\u043e \u043f\u043e\u043a\u0430\u0437\u043d\u0438\u043a\u0438.\n\n\u0417\u0430\u0437\u0432\u0438\u0447\u0430\u0439 \u0441\u0442\u0430\u0442\u0443\u0441\u043d\u0456 \u0435\u0444\u0435\u043a\u0442\u0438 \u043f\u043e\u0434\u0456\u043b\u044f\u044e\u0442\u044c\u0441\u044f \u043d\u0430:\n* **\u041f\u043e\u0437\u0438\u0442\u0438\u0432\u043d\u0456 (\u0431\u0430\u0444\u0438):** \u043d\u0430\u043f\u0440\u0438\u043a\u043b\u0430\u0434, \u043f\u043e\u0441\u0438\u043b\u0435\u043d\u043d\u044f \u0430\u0442\u0430\u043a\u0438, \u0437\u0430\u0445\u0438\u0441\u0442\u0443 \u0430\u0431\u043e \u0440\u0435\u0433\u0435\u043d\u0435\u0440\u0430\u0446\u0456\u044f \u0437\u0434\u043e\u0440\u043e\u0432'\u044f.\n* **\u041d\u0435\u0433\u0430\u0442\u0438\u0432\u043d\u0456 (\u0434\u0435\u0431\u0430\u0444\u0438):** \u043f\u0435\u0440\u0456\u043e\u0434\u0438\u0447\u043d\u0430 \u0448\u043a\u043e\u0434\u0430 (\u043e\u0442\u0440\u0443\u0442\u0430, \u0433\u043e\u0440\u0456\u043d\u043d\u044f), \u043e\u0441\u043b\u0430\u0431\u043b\u0435\u043d\u043d\u044f \u0430\u0442\u0430\u043a\u0438 \u0447\u0438 \u0431\u0440\u043e\u043d\u0456.\n* **\u0415\u0444\u0435\u043a\u0442\u0438 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044e:** \u043f\u0440\u043e\u043f\u0443\u0441\u043a \u0445\u043e\u0434\u0443, \u043e\u0433\u043b\u0443\u0448\u0435\u043d\u043d\u044f, \u0437\u0430\u043c\u043e\u0440\u043e\u0436\u0435\u043d\u043d\u044f \u0447\u0438 \u0437\u0430\u0431\u043e\u0440\u043e\u043d\u0430 \u0440\u043e\u0437\u0456\u0433\u0440\u0443\u0432\u0430\u0442\u0438 \u043f\u0435\u0432\u043d\u0456 \u0442\u0438\u043f\u0438 \u043a\u0430\u0440\u0442.\n\n\u0411\u0456\u043b\u044c\u0448\u0456\u0441\u0442\u044c \u0441\u0442\u0430\u0442\u0443\u0441\u0456\u0432 \u043c\u0430\u044e\u0442\u044c **\u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c** (\u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0445\u043e\u0434\u0456\u0432/\u0440\u0430\u0443\u043d\u0434\u0456\u0432, \u043f\u0440\u043e\u0442\u044f\u0433\u043e\u043c \u044f\u043a\u0438\u0445 \u0434\u0456\u0454 \u0435\u0444\u0435\u043a\u0442) \u0442\u0430/\u0430\u0431\u043e **\u0441\u0442\u0435\u043a\u0438** (\u0440\u0456\u0432\u043d\u0456 \u043d\u0430\u043a\u043e\u043f\u0438\u0447\u0435\u043d\u043d\u044f, \u044f\u043a\u0456 \u043f\u043e\u0441\u0438\u043b\u044e\u044e\u0442\u044c \u0441\u0438\u043b\u0443 \u0447\u0438 \u0442\u0440\u0438\u0432\u0430\u043b\u0456\u0441\u0442\u044c \u0435\u0444\u0435\u043a\u0442\u0443).",
+        "thoughtSignature": "EosFCogFAVjVB3sI-qoslo9-6u1yxih9RGXM7IU7GYmSOMeGSiq6QkK3wsHTc7AoFkp2M9sjXB85axLbZO4-YHqJUugP3cZtcGJC5x3o7aPecsJvJ8P-4EYZHn8l6C03KgxVni5iaRgqheYBOF3gOFF04dxlMY0pYhRGf_rWkOt7coAarbbnUFdcGfnGIuAqH0i8vC6muDNhKXd5eqtYyaMAs4mdCMDJcl4cMjv3zuOSC3LOliXFvac8KSEtxTzrEiqSYpGAwnoOj3NzwAEyRHtCXkPOF02cuLKeVB634ocfTIadnly5245jkXk10Rk_Bs1fS8O03Wz08kmrDHR93XppMZxZSxNNaJp9bOgfWM-bgqlTKoYCAStZzzjMtzPIDOrAjjsE2zC2RZ24THhbBYeQd-addcSY62uUf3zEvEtS61MI6XXBLa1LudJaRUu2fm-UBt4IuvDGsXXxSt5J79Vbv1LwMLwsd_eL2IAPi5-My0uU363aD9lvOed8zpnU0XxXf9wPkAiTHwjaX1vcFoTzwaLco-f4H-5ydT_sob-RPrN16a1egjlgT-zvKj8x1Rjk6u5kRbVXuWny43uLqnSX_jmK4hgjETR-dP7JNCxRYokjAJ_qs7yFI00TA8b-V81xqYbNevplc9vipqhdLmclUc55f5PB1alh_-6wJzyA9U4k2-mkAM9GXkJo1SwQ_buudE9-7ZNFvK0u-BTiYVQoehE1NalrfU1Pj49Q-WA_H_y8Yo_bkjZryuM9LnR2Uz5r2LF0M0hoqmDZwqFi2FecI6fQyV2gRpGlxMMzTGZ54prgUfag2hboukXr3Y1F8xWus1m1iu4QjkLYvtZScr0mz3VplqXn8V4nNqMm"
+      }
+    ],
+    "role": "model"
+  },
+  "finishReason": "STOP",
+  "usageMetadata": {
+    "candidatesTokenCount": 229,
+    "promptTokenCount": 810,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 810
+      }
+    ],
+    "thoughtsTokenCount": 96,
+    "totalTokenCount": 1135
+  },
+  "invocationId": "e-329cff36-4455-44e5-ba0c-33a3c26e54a0",
+  "author": "adk_agent",
+  "actions": {
+    "stateDelta": {},
+    "artifactDelta": {},
+    "requestedAuthConfigs": {},
+    "requestedToolConfirmations": {}
+  },
+  "nodeInfo": {
+    "path": "adk_agent@1"
+  },
+  "id": "6edea73b-fb4d-4324-8d78-5fcadabae311",
+  "timestamp": 1795896218.973904
+}
+
+
+Session: a9e1e29c-04ee-431d-b74e-5c8e025b7d4e
+  Resume with: agents-cli run "<message>" --session-id a9e1e29c-04ee-431d-b74e-5c8e025b7d4e
+
+real	0m5.377s
+user	0m0.419s
+sys	0m0.036s

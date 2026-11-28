@@ -1,0 +1,22 @@
+[project]
+name = "manual-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nikita Horshcharuk", email = "nikita.horshcharuk@nure.ua" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.6.1",
+    "python-dotenv>=1.2.4",
+]
+
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
