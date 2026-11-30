@@ -1,0 +1,14 @@
+QUERY (A, rag): Якою клавішею в Inside the Screen відкривається інвентар?
+
+Інвентар відкривається клавішею «I» [[Інвентар і бойова колода#Як відкрити інвентар і що в ньому видно?]][[Технології проєкту#Як гравець керує грою?]].
+
+[rag] LLM calls: 1, embedding calls: 1, time: 6.02 s
+trace saved: traces/rag_20261129_005322.json
+
+CITATIONS:
+{
+  "cited": 2,
+  "valid": 2,
+  "invalid": [],
+  "grounded": true
+}

@@ -1,0 +1,23 @@
+QUERY (B, rag): Які рішення зі Slay the Spire та Inscryption використано в бойовій системі Inside the Screen?
+
+Зі **Slay the Spire** для бойової системи Inside the Screen взято такі рішення:
+- побудову бойового інтерфейсу, де гравець бачить доступні карти, ресурс, здоров'я персонажів та намір противника [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]];
+- систему колоди, руки та скиду [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]];
+- відображення наступної дії ворога [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]];
+- пряме застосування карт до ворогів, що ближче до концепції гри, ніж карткове або клітинкове поле [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].
+
+З **Inscryption** використано такі рішення:
+- підхід до розіграшу карт через окремий ресурс, де кожна карта потребує певної кількості ресурсів або виконання додаткових умов [[Inscryption#Що з Inscryption взято в Inside the Screen?]];
+- підхід, за якого отримані карти впливають на подальший склад колоди та визначають доступні дії гравця в бою [[Inscryption#Що з Inscryption взято в Inside the Screen?]];
+- використання карт як частини світу та основного інструмента взаємодії з грою [[Inscryption#Що з Inscryption взято в Inside the Screen?]].
+
+[rag] LLM calls: 1, embedding calls: 1, time: 6.90 s
+trace saved: traces/rag_20261129_005410.json
+
+CITATIONS:
+{
+  "cited": 7,
+  "valid": 7,
+  "invalid": [],
+  "grounded": true
+}

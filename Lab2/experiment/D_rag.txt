@@ -1,0 +1,14 @@
+QUERY (D, rag): Як у Inside the Screen працює крафт карт?
+
+У базі знань немає інформації про те, як у Inside the Screen працює крафт карт.
+
+[rag] LLM calls: 1, embedding calls: 1, time: 7.00 s
+trace saved: traces/rag_20261129_005606.json
+
+CITATIONS:
+{
+  "cited": 0,
+  "valid": 0,
+  "invalid": [],
+  "grounded": false
+}

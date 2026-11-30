@@ -1,0 +1,36 @@
+QUERY (B, agent): Які рішення зі Slay the Spire та Inscryption використано в бойовій системі Inside the Screen?
+
+
+STEP 1
+  ACTION:      search_knowledge {'query': 'Inside the Screen бойова система Slay the Spire Inscryption'}
+  DECISION:    Шукаю інформацію про бойову систему Inside the Screen та запозичені рішення зі Slay the Spire та Inscryption.
+  OBSERVATION: <fragment source="[[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]]" path="Аналоги/Slay the S ... (2881 chars)
+
+STEP 2
+  ACTION:      finish {'answer': "У бойовій системі Inside the Screen використано такі рішення з аналогів:\n\n**Зі Slay the Spire:**\n- **Система колоди, руки та скиду** [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].\n- **Відображення наміру ворога** (наступної дії противника), що робить картковий бій зрозумілим і тактичним [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].\n- **Бойовий інтерфейс**, де гравець наочно бачить доступні карти, ресурс, здоров'я персонажів і наміри ворогів [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].\n- **Пряме застосування карт до ворогів**, без використання карткового або клітинкового поля [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].\n\n**З Inscryption:**\n- **Розіграш карт через окремий ресурс** або виконання додаткових умов для їх використання [[Inscryption#Що з Inscryption взято в Inside the Screen?]].\n- **Підхід до побудови колоди**, де отримані карти впливають на її подальший склад і безпосередньо визначають доступні дії гравця в бою [[Inscryption#Що з Inscryption взято в Inside the Screen?]].\n- **Концепція карт як частини світу** та основного інструмента взаємодії з грою [[Inscryption#Що з Inscryption взято в Inside the Screen?]]."}
+  DECISION:    Знайдено вичерпну інформацію про запозичені рішення з обох ігор для бойової системи.
+
+FINAL ANSWER:
+У бойовій системі Inside the Screen використано такі рішення з аналогів:
+
+**Зі Slay the Spire:**
+- **Система колоди, руки та скиду** [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].
+- **Відображення наміру ворога** (наступної дії противника), що робить картковий бій зрозумілим і тактичним [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].
+- **Бойовий інтерфейс**, де гравець наочно бачить доступні карти, ресурс, здоров'я персонажів і наміри ворогів [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].
+- **Пряме застосування карт до ворогів**, без використання карткового або клітинкового поля [[Slay the Spire#Що зі Slay the Spire взято в Inside the Screen?]].
+
+**З Inscryption:**
+- **Розіграш карт через окремий ресурс** або виконання додаткових умов для їх використання [[Inscryption#Що з Inscryption взято в Inside the Screen?]].
+- **Підхід до побудови колоди**, де отримані карти впливають на її подальший склад і безпосередньо визначають доступні дії гравця в бою [[Inscryption#Що з Inscryption взято в Inside the Screen?]].
+- **Концепція карт як частини світу** та основного інструмента взаємодії з грою [[Inscryption#Що з Inscryption взято в Inside the Screen?]].
+
+[agent] steps: 2, LLM calls: 2, embedding calls: 1, stop: finish, time: 15.06 s
+trace saved: traces/trace_20261129_005426.json
+
+CITATIONS:
+{
+  "cited": 7,
+  "valid": 7,
+  "invalid": [],
+  "grounded": true
+}
