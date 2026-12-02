@@ -1,0 +1,192 @@
+{
+  "state": {
+    "drafts": 2,
+    "feedback": "Карта занадто потужна (15 сумарної шкоди за 1 ОД). Потрібно зменшити силу або змінити вартість.; Варіант 1 для балансу: підвищити вартість до 2 ОД, зберігши поточні показники шкоди та горіння.; Варіант 2 для балансу: залишити вартість 1 ОД, але зменшити пряму шкоду до 3 та горіння до 2 на 2 ходи.; Уточніть ціль у тексті карти та капіталізуйте ключові слова, наприклад: 'Deal 6 Damage to an enemy. Apply 3 Burning for 3 turns.'",
+    "format_issues": [],
+    "request": "Факел: підпалює ворога, а якщо він уже горить, завдає додаткової шкоди.",
+    "card": {
+      "card_id": "searing_strike",
+      "name": "Searing Strike",
+      "cost": 2,
+      "categories": [
+        "Damage",
+        "Burning"
+      ],
+      "instant_effects": [
+        {
+          "kind": "damage",
+          "value": 6,
+          "target": "enemy"
+        }
+      ],
+      "status_effects": [
+        {
+          "status": "burning",
+          "value": 3,
+          "duration": 3,
+          "stacks": 1,
+          "target": "enemy"
+        }
+      ],
+      "description": "Deal 6 Damage to an enemy. Apply 3 Burning for 3 turns.",
+      "flavor": "A blazing strike that leaves victims engulfed in relentless flames.",
+      "assumptions": [
+        "Обрано Варіант 1: вартість підвищено до 2 ОД для збереження потужності ефектів і збалансування сумарної шкоди.",
+        "Ціль чітко зазначено в описі, ключові слова капіталізовано згідно з рекомендаціями."
+      ]
+    },
+    "worth": 13.2,
+    "worth_per_ap": 6.6,
+    "text_review": {
+      "clarity": 5,
+      "issues": [
+        "У другому реченні не вказано ціль безпосередньо (бажано уточнити 'to it')."
+      ],
+      "suggested_description": "Deal 6 Damage and apply 3 Burning for 3 turns to an enemy."
+    },
+    "balance_review": {
+      "power": "fair",
+      "issues": [
+        "Низька миттєва шкода для вартості 2 ОД (лише 6 шкоди, що дорівнює Strike за 1 ОД).",
+        "Шкода від горіння розтягнута на 3 ходи (9 сумарної шкоди), що робить картку занадто повільною проти швидких загроз."
+      ],
+      "suggestions": [
+        "Збільшити миттєву шкоду до 8 (загальна цінність зросте до 15.2, або 7.6 за ОД, що залишається в межах балансу).",
+        "Зробити горіння швидшим: 4 горіння на 2 ходи замість 3 на 3 ходи (сумарна шкода 8 за 2 ходи замість 9 за 3 ходи, цінність 12.4)."
+      ]
+    },
+    "verdict": {
+      "decision": "APPROVE",
+      "comments": []
+    },
+    "stop_reason": "approved",
+    "report": "# Searing Strike (`searing_strike`)\n\n**Вартість:** 2 • **Категорії:** Damage, Burning\n\n> Deal 6 Damage to an enemy. Apply 3 Burning for 3 turns.\n\n*A blazing strike that leaves victims engulfed in relentless flames.*\n\n## Ефекти\n- damage 6 → enemy\n- burning 3 × 1 на 3 ход. → enemy\n\n## Баланс (цінність 13.2, 6.6 на очко дії)\nОцінка аналітика: fair\n- Низька миттєва шкода для вартості 2 ОД (лише 6 шкоди, що дорівнює Strike за 1 ОД).\n- Шкода від горіння розтягнута на 3 ходи (9 сумарної шкоди), що робить картку занадто повільною проти швидких загроз.\n\n## Текст карти (зрозумілість 5/5)\n- У другому реченні не вказано ціль безпосередньо (бажано уточнити 'to it').\n\n## Припущення\n- Обрано Варіант 1: вартість підвищено до 2 ОД для збереження потужності ефектів і збалансування сумарної шкоди.\n- Ціль чітко зазначено в описі, ключові слова капіталізовано згідно з рекомендаціями.\n\n## Рішення\nAPPROVE після 2 чернеток (причина зупинки: approved)."
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "author": "card_team",
+      "node": "intake@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 16.73,
+      "author": "card_designer",
+      "node": "card_designer@1",
+      "route": null,
+      "text": "{\n  \"card_id\": \"torch\",\n  \"name\": \"Torch\",\n  \"cost\": 1,\n  \"categories\": [\n    \"Damage\",\n    \"Burning\"\n  ],\n  \"instant_effects\": [\n    {\n      \"kind\": \"damage\",\n      \"value\": 6,\n      \"target\": \"enemy\"\n    }\n  ],\n  \"status_effects\": [\n    {\n      \"status\": \"burning\",\n      \"value\": 3,\n      \"duratio"
+    },
+    {
+      "t": 16.74,
+      "author": "card_team",
+      "node": "format_check@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 51.04,
+      "author": "rules_editor",
+      "node": "rules_editor@1",
+      "route": null,
+      "text": "{\n  \"clarity\": 4,\n  \"issues\": [\n    \"Ключові слова «Damage» та «Burning» слід писати з великої літери.\",\n    \"Не зазначено ціль у тексті карти (наприклад, «an enemy»).\"\n  ],\n  \"suggested_description\": \"Deal 6 Damage to an enemy. Apply 3 Burning for 3 turns.\"\n}"
+    },
+    {
+      "t": 62.35,
+      "author": "balance_analyst",
+      "node": "balance_analyst@1",
+      "route": null,
+      "text": "{\n  \"power\": \"overpowered\",\n  \"issues\": [\n    \"Сумарна шкода карти становить 15 (6 миттєвої + 9 періодичної) всього за 1 ОД, що затьмарює базовий Strike (6 шкоди) та Iron Sword (11 шкоди за 2 ОД).\",\n    \"Миттєва шкода карти (6) повністю повторює Strike, через що потужний статус горіння (3 шкоди на 3"
+    },
+    {
+      "t": 62.36,
+      "author": "card_team",
+      "node": "reviews@1",
+      "route": null,
+      "text": ""
+    },
+    {
+      "t": 88.55,
+      "author": "lead_designer",
+      "node": "lead_designer@1",
+      "route": null,
+      "text": "{\n  \"decision\": \"REVISE\",\n  \"comments\": [\n    \"Карта занадто потужна (15 сумарної шкоди за 1 ОД). Потрібно зменшити силу або змінити вартість.\",\n    \"Варіант 1 для балансу: підвищити вартість до 2 ОД, зберігши поточні показники шкоди та горіння.\",\n    \"Варіант 2 для балансу: залишити вартість 1 ОД, "
+    },
+    {
+      "t": 88.55,
+      "author": "card_team",
+      "node": "gate@1",
+      "route": "revise",
+      "text": ""
+    },
+    {
+      "t": 138.7,
+      "author": "card_designer",
+      "node": "card_designer@2",
+      "route": null,
+      "text": "{\n  \"card_id\": \"searing_strike\",\n  \"name\": \"Searing Strike\",\n  \"cost\": 2,\n  \"categories\": [\n    \"Damage\",\n    \"Burning\"\n  ],\n  \"instant_effects\": [\n    {\n      \"kind\": \"damage\",\n      \"value\": 6,\n      \"target\": \"enemy\"\n    }\n  ],\n  \"status_effects\": [\n    {\n      \"status\": \"burning\",\n      \"value\":"
+    },
+    {
+      "t": 138.7,
+      "author": "card_team",
+      "node": "format_check@2",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 149.55,
+      "author": "balance_analyst",
+      "node": "balance_analyst@2",
+      "route": null,
+      "text": "{\n  \"power\": \"fair\",\n  \"issues\": [\n    \"Низька миттєва шкода для вартості 2 ОД (лише 6 шкоди, що дорівнює Strike за 1 ОД).\",\n    \"Шкода від горіння розтягнута на 3 ходи (9 сумарної шкоди), що робить картку занадто повільною проти швидких загроз.\"\n  ],\n  \"suggestions\": [\n    \"Збільшити миттєву шкоду "
+    },
+    {
+      "t": 163.75,
+      "author": "rules_editor",
+      "node": "rules_editor@2",
+      "route": null,
+      "text": "{\n  \"clarity\": 5,\n  \"issues\": [\n    \"У другому реченні не вказано ціль безпосередньо (бажано уточнити 'to it').\"\n  ],\n  \"suggested_description\": \"Deal 6 Damage and apply 3 Burning for 3 turns to an enemy.\"\n}"
+    },
+    {
+      "t": 163.75,
+      "author": "card_team",
+      "node": "reviews@2",
+      "route": null,
+      "text": ""
+    },
+    {
+      "t": 176.64,
+      "author": "lead_designer",
+      "node": "lead_designer@2",
+      "route": null,
+      "text": "{\"decision\":\"APPROVE\",\"comments\":[]}"
+    },
+    {
+      "t": 176.64,
+      "author": "card_team",
+      "node": "gate@2",
+      "route": "publish",
+      "text": ""
+    },
+    {
+      "t": 176.64,
+      "author": "card_team",
+      "node": "publish@1",
+      "route": null,
+      "text": "# Searing Strike (`searing_strike`)\n\n**Вартість:** 2 • **Категорії:** Damage, Burning\n\n> Deal 6 Damage to an enemy. Apply 3 Burning for 3 turns.\n\n*A blazing strike that leaves victims engulfed in relentless flames.*\n\n## Ефекти\n- damage 6 → enemy\n- burning 3 × 1 на 3 ход. → enemy\n\n## Баланс (цінність"
+    }
+  ],
+  "llm_calls": {
+    "card_designer": 2,
+    "rules_editor": 2,
+    "balance_analyst": 2,
+    "lead_designer": 2
+  },
+  "tokens": {
+    "card_designer": 3180,
+    "rules_editor": 1536,
+    "balance_analyst": 2763,
+    "lead_designer": 2507
+  },
+  "seconds": 176.64
+}

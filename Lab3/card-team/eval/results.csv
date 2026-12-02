@@ -1,0 +1,11 @@
+id,system,effects,format_issues,worth_per_ap,within_budget,power,balance_issues,clarity,assumptions,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,2,0,11.2,True,strong,2,4,2,1,approved,4,4901,59.2
+R1,solo,2,0,12.2,True,fair,1,5,2,1,single call,1,1617,14.36
+R2,team,2,0,6.4,True,fair,2,5,2,2,approved,8,8823,146.54
+R2,solo,2,0,11.2,True,fair,1,5,1,1,single call,1,1323,13.04
+R3,team,2,0,11.0,True,strong,2,4,2,3,approved,9,14585,176.09
+R3,solo,2,0,10.8,True,fair,2,5,2,1,single call,1,4291,49.82
+R4,team,2,0,13.2,True,strong,2,4,1,1,approved,4,4793,34.84
+R4,solo,2,0,8.8,True,fair,2,5,2,1,single call,1,2443,29.92
+R5,team,2,0,4.8,True,fair,2,4,2,1,approved,4,4849,39.24
+R5,solo,2,0,4.8,True,fair,2,5,2,1,single call,1,1611,40.48

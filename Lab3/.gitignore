@@ -1,0 +1,7 @@
+# Не потрапляють у Git: ключ API, віртуальні середовища, службові файли Python, запуски
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+runs/

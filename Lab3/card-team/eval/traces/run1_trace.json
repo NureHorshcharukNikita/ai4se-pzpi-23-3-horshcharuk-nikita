@@ -1,0 +1,144 @@
+{
+  "state": {
+    "drafts": 1,
+    "feedback": "",
+    "format_issues": [],
+    "request": "Отруйний кинджал: слабкий удар, який накладає на ворога отруту на кілька ходів.",
+    "card": {
+      "card_id": "poisoned_dagger",
+      "name": "Poisoned Dagger",
+      "cost": 1,
+      "categories": [
+        "Damage",
+        "Poison"
+      ],
+      "instant_effects": [
+        {
+          "kind": "damage",
+          "value": 4,
+          "target": "enemy"
+        }
+      ],
+      "status_effects": [
+        {
+          "status": "poison",
+          "value": 3,
+          "duration": 3,
+          "stacks": 1,
+          "target": "enemy"
+        }
+      ],
+      "description": "Deal 4 damage. Apply 3 poison for 3 turns.",
+      "flavor": "A subtle scratch is all it takes for the venom to do its sinister work.",
+      "assumptions": [
+        "Припущено, що карта коштує 1 очко дії та орієнтована на швидке накладання отрути з невеликою прямою шкодою.",
+        "Отрута діє 3 ходи з силою 3 одиниці за хід (1 стек)."
+      ]
+    },
+    "worth": 11.2,
+    "worth_per_ap": 11.2,
+    "balance_review": {
+      "power": "strong",
+      "issues": [
+        "Сумарна шкода карти (13 одиниць: 4 миттєвої + 9 від отрути) більш ніж удвічі перевищує базовий Strike (6 шкоди за 1 ОД).",
+        "Цінність карти за формулою становить 11.2 за 1 ОД, що майже вдвічі вище за типові карти вартістю 1 ОД (5-6 балів)."
+      ],
+      "suggestions": [
+        "Зменшити пряму шкоду з 4 до 2, а значення отрути з 3 до 2 на 3 ходи (разом 8 шкоди, розрахункова цінність 6.8).",
+        "Або підвищити вартість карти з 1 до 2 ОД без зміни числових показників (ефективність становитиме 5.6 за ОД)."
+      ]
+    },
+    "text_review": {
+      "clarity": 4,
+      "issues": [
+        "Ключові слова гри 'Damage' та 'Poison' мають бути написані з великої літери.",
+        "Не зазначено ціль ефектів (супротивник)."
+      ],
+      "suggested_description": "Deal 4 Damage to an enemy. Apply 3 Poison for 3 turns."
+    },
+    "verdict": {
+      "decision": "APPROVE",
+      "comments": []
+    },
+    "stop_reason": "approved",
+    "report": "# Poisoned Dagger (`poisoned_dagger`)\n\n**Вартість:** 1 • **Категорії:** Damage, Poison\n\n> Deal 4 damage. Apply 3 poison for 3 turns.\n\n*A subtle scratch is all it takes for the venom to do its sinister work.*\n\n## Ефекти\n- damage 4 → enemy\n- poison 3 × 1 на 3 ход. → enemy\n\n## Баланс (цінність 11.2, 11.2 на очко дії)\nОцінка аналітика: strong\n- Сумарна шкода карти (13 одиниць: 4 миттєвої + 9 від отрути) більш ніж удвічі перевищує базовий Strike (6 шкоди за 1 ОД).\n- Цінність карти за формулою становить 11.2 за 1 ОД, що майже вдвічі вище за типові карти вартістю 1 ОД (5-6 балів).\n\n## Текст карти (зрозумілість 4/5)\n- Ключові слова гри 'Damage' та 'Poison' мають бути написані з великої літери.\n- Не зазначено ціль ефектів (супротивник).\n\n## Припущення\n- Припущено, що карта коштує 1 очко дії та орієнтована на швидке накладання отрути з невеликою прямою шкодою.\n- Отрута діє 3 ходи з силою 3 одиниці за хід (1 стек).\n\n## Рішення\nAPPROVE після 1 чернеток (причина зупинки: approved)."
+  },
+  "trace": [
+    {
+      "t": 0.0,
+      "author": "card_team",
+      "node": "intake@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 34.28,
+      "author": "card_designer",
+      "node": "card_designer@1",
+      "route": null,
+      "text": "{\n  \"card_id\": \"poisoned_dagger\",\n  \"name\": \"Poisoned Dagger\",\n  \"cost\": 1,\n  \"categories\": [\n    \"Damage\",\n    \"Poison\"\n  ],\n  \"instant_effects\": [\n    {\n      \"kind\": \"damage\",\n      \"value\": 4,\n      \"target\": \"enemy\"\n    }\n  ],\n  \"status_effects\": [\n    {\n      \"status\": \"poison\",\n      \"value\":"
+    },
+    {
+      "t": 34.28,
+      "author": "card_team",
+      "node": "format_check@1",
+      "route": "ok",
+      "text": ""
+    },
+    {
+      "t": 79.35,
+      "author": "balance_analyst",
+      "node": "balance_analyst@1",
+      "route": null,
+      "text": "{\n  \"power\": \"strong\",\n  \"issues\": [\n    \"Сумарна шкода карти (13 одиниць: 4 миттєвої + 9 від отрути) більш ніж удвічі перевищує базовий Strike (6 шкоди за 1 ОД).\",\n    \"Цінність карти за формулою становить 11.2 за 1 ОД, що майже вдвічі вище за типові карти вартістю 1 ОД (5-6 балів).\"\n  ],\n  \"sugges"
+    },
+    {
+      "t": 80.41,
+      "author": "rules_editor",
+      "node": "rules_editor@1",
+      "route": null,
+      "text": "{\n  \"clarity\": 4,\n  \"issues\": [\n    \"Ключові слова гри 'Damage' та 'Poison' мають бути написані з великої літери.\",\n    \"Не зазначено ціль ефектів (супротивник).\"\n  ],\n  \"suggested_description\": \"Deal 4 Damage to an enemy. Apply 3 Poison for 3 turns.\"\n}"
+    },
+    {
+      "t": 80.41,
+      "author": "card_team",
+      "node": "reviews@1",
+      "route": null,
+      "text": ""
+    },
+    {
+      "t": 109.56,
+      "author": "lead_designer",
+      "node": "lead_designer@1",
+      "route": null,
+      "text": "{\n  \"decision\": \"APPROVE\",\n  \"comments\": []\n}"
+    },
+    {
+      "t": 109.56,
+      "author": "card_team",
+      "node": "gate@1",
+      "route": "publish",
+      "text": ""
+    },
+    {
+      "t": 109.56,
+      "author": "card_team",
+      "node": "publish@1",
+      "route": null,
+      "text": "# Poisoned Dagger (`poisoned_dagger`)\n\n**Вартість:** 1 • **Категорії:** Damage, Poison\n\n> Deal 4 damage. Apply 3 poison for 3 turns.\n\n*A subtle scratch is all it takes for the venom to do its sinister work.*\n\n## Ефекти\n- damage 4 → enemy\n- poison 3 × 1 на 3 ход. → enemy\n\n## Баланс (цінність 11.2, 11"
+    }
+  ],
+  "llm_calls": {
+    "card_designer": 1,
+    "balance_analyst": 1,
+    "rules_editor": 1,
+    "lead_designer": 1
+  },
+  "tokens": {
+    "card_designer": 1029,
+    "balance_analyst": 1440,
+    "rules_editor": 765,
+    "lead_designer": 1902
+  },
+  "seconds": 109.57
+}
