@@ -1,0 +1,26 @@
+[project]
+name = "card-workbench"
+version = "1.0.0"
+description = "Робоче місце геймдизайнера InsideTheScreen: база знань (ЛР 2) + команда агентів (ЛР 3)"
+readme = "README.md"
+authors = [
+    { name = "Nikita Horshcharuk", email = "nikita.horshcharuk@nure.ua" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk==2.15.1",  # версія ЛР 3
+    "chromadb==1.5.9",  # версія ЛР 2: той самий формат індексу
+    "python-frontmatter>=1.3.0",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.45.0",
+    "pandas>=2.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
